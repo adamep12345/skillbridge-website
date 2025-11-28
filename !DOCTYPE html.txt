@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkillBridge</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* Basic styling */
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background:#f7fbff; color:#0f1724; }
+    header { background: #1e60ff; color: white; padding: 40px 20px; text-align: center; }
+    header h1 { margin: 0 0 10px; }
+    header p { margin: 0 0 20px; font-size: 18px; }
+    header button { margin: 5px; padding: 10px 20px; border: none; border-radius: 6px; background: #0b66ff; color: white; cursor:pointer; }
+    section { padding: 40px 20px; max-width: 1000px; margin: 0 auto; }
+    h2 { margin-bottom: 20px; color: #0b66ff; }
+    .card { background: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+    .categories { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 20px; }
+    .category { background: #e0f0ff; padding: 10px 15px; border-radius: 12px; font-weight: bold; }
+    footer { background: #eee; padding: 20px; text-align: center; }
+    footer a { margin: 0 10px; color: #1e60ff; text-decoration: none; }
+    @media(max-width:600px){ header button{width:100%; margin-bottom:10px;} .categories{flex-direction:column;} }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>SkillBridge</h1>
+  <p>Connect with Micro-Internships That Build Experience.</p>
+  <button>Find Opportunities</button>
+  <button>For Businesses</button>
+</header>
+
+<section>
+  <h2>How It Works — Students</h2>
+  <div class="card">
+    <strong>Step 1:</strong> Browse available micro-internships by category and duration.
+  </div>
+  <div class="card">
+    <strong>Step 2:</strong> Apply to projects that match your skills.
+  </div>
+  <div class="card">
+    <strong>Step 3:</strong> Complete the internship and gain experience & feedback.
+  </div>
+</section>
+
+<section>
+  <h2>How It Works — Businesses</h2>
+  <div class="card">
+    <strong>Step 1:</strong> Post a short-term project for students.
+  </div>
+  <div class="card">
+    <strong>Step 2:</strong> Review applications and select the best candidates.
+  </div>
+  <div class="card">
+    <strong>Step 3:</strong> Mentor and receive results from interns.
+  </div>
+</section>
+
+<section>
+  <h2>Categories</h2>
+  <div class="categories">
+    <div class="category">Marketing</div>
+    <div class="category">Tech</div>
+    <div class="category">Business</div>
+    <div class="category">Design</div>
+  </div>
+</section>
+
+<section>
+  <h2>Opportunities</h2>
+  <div class="card">
+    <strong>Junior Marketing Analyst — Bright Café</strong>
+    <p>Duration: 2 weeks • Paid • Remote</p>
+    <p>Work on customer acquisition campaigns and gain real marketing experience.</p>
+    <button>Apply Now</button>
+  </div>
+  <div class="card">
+    <strong>Frontend Mini-Project — PixelWave</strong>
+    <p>Duration: 3 weeks • Unpaid • Remote</p>
+    <p>Build a small landing page and learn front-end development.</p>
+    <button>Apply Now</button>
+  </div>
+</section>
+
+<section>
+  <h2>Testimonials</h2>
+  <div class="card">
+    <p>"I gained real-world experience in 3 weeks — the project led to my first freelance client." — Aisha, Graduate</p>
+  </div>
+  <div class="card">
+    <p>"SkillBridge helped our café find a social media intern who doubled our engagement." — Tom, Small Business Owner</p>
+  </div>
+</section>
+
+<footer>
+  SkillBridge © 2025 • 
+  <a href="#">About</a> • 
+  <a href="#">Pricing</a> • 
+  <a href="#">Blog</a> • 
+  <a href="#">Contact</a>
+</footer>
+
+</body>
+</html>
